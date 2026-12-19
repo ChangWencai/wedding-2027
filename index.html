@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="theme-color" content="#F7F4EE" />
+
+  <title>常文才 &amp; 刘馨怡 · 婚礼邀请函 | 2027.01.01</title>
+  <meta name="description" content="诚邀您出席常文才与刘馨怡的婚礼｜2027年1月1日 午宴｜安徽省安庆市望江开元名庭大酒店" />
+
+  <!-- 社交分享预览卡片（微信 / iMessage / Telegram） -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="常文才 & 刘馨怡 · 婚礼邀请函" />
+  <meta property="og:description" content="2027.01.01 午宴 · 安徽省安庆市望江开元名庭大酒店" />
+  <meta property="og:image" content="https://changwencai.github.io/wedding-2027/assets/og-cover.jpg" />
+  <meta property="og:url" content="https://changwencai.github.io/wedding-2027/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- 非阻塞加载杂志衬线字体（离线/弱网环境自动优雅降级为 Songti SC + Didot/Baskerville） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=Noto+Serif+SC:wght@300;400;500;600&display=swap"
+    media="print"
+    onload="this.media='all'"
+  />
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=Noto+Serif+SC:wght@300;400;500;600&display=swap"
+    />
+  </noscript>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231A1714'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23A88D68' stroke-width='1.5'/%3E%3Ctext x='32' y='40' font-family='Georgia,serif' font-size='22' fill='%23F7F4EE' text-anchor='middle'%3E%E5%96%9C%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-cover-locked">
+  <!-- 极细阅读进度条 -->
+  <div class="reading-progress" aria-hidden="true">
+    <span class="reading-progress__bar" id="progressBar"></span>
+  </div>
+
+  <!-- 桌面端两侧留白杂志刊眉装饰 -->
+  <aside class="desk-rail desk-rail--left" aria-hidden="true">
+    <span>THE WEDDING ISSUE</span>
+    <span class="desk-rail__line"></span>
+    <span>NO. 01 · 2027</span>
+  </aside>
+  <aside class="desk-rail desk-rail--right" aria-hidden="true">
+    <span>WENCAI &amp; XINYI</span>
+    <span class="desk-rail__line"></span>
+    <span>WANGJIANG · ANQING</span>
+  </aside>
+
+  <!-- 轻量质感噪点叠层 -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- 顶部浮动极简导航栏（开启请柬后显现） -->
+  <header class="floating-nav" id="floatingNav" aria-label="请柬导航">
+    <div class="floating-nav__inner">
+      <button class="floating-nav__brand" id="navTopBtn" type="button" aria-label="回到封面">
+        <span class="floating-nav__mono">W&amp;X</span>
+        <span class="floating-nav__chapter" id="chapterIndicator">01 / 07</span>
+      </button>
+      <div class="floating-nav__actions">
+        <button class="nav-icon-btn" id="rsvpQuickBtn" type="button">回执</button>
+        <button
+          class="music-btn"
+          id="musicToggleBtn"
+          type="button"
+          aria-label="播放或暂停背景音乐"
+          aria-pressed="false"
+        >
+          <span class="music-btn__bars" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </span>
+          <span class="music-btn__label" id="musicLabel">乐声</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主杂志视口容器（手机全屏 / 桌面居中精装画册比例） -->
+  <main class="magazine-shell" id="magazineShell">
+
+    <!-- ==================== 00 · 动态开场封面 ==================== -->
+    <section class="cover-stage" id="coverStage" aria-label="婚礼请柬封面">
+      <div class="cover-media">
+        <img
+          src="assets/photos/studio-05-cover.webp"
+          alt="常文才与刘馨怡白棚高定婚纱照封面"
+          class="cover-media__img"
+          decoding="async"
+          fetchpriority="high"
+        />
+        <!-- 顶部与底部的极轻微渐变，仅确保文字可读，绝不遮挡人物与色调 -->
+        <div class="cover-media__vignette-top" aria-hidden="true"></div>
+        <div class="cover-media__vignette-bottom" aria-hidden="true"></div>
+      </div>
+
+      <!-- 杂志刊头：落位于白棚右上纯净留白区，完全避开新人面部 -->
+      <div class="cover-editorial-top">
+        <p class="cover-kicker cover-anim" style="--delay: 0.15s">
+          THE WEDDING ISSUE &nbsp;·&nbsp; NO. 01
+        </p>
+        <div class="cover-masthead cover-anim" style="--delay: 0.3s">
+          <p class="cover-date-en">JAN 01, 2027</p>
+          <h1 class="cover-names">
+            <span>常文才</span>
+            <em class="cover-amp">&amp;</em>
+            <span>刘馨怡</span>
+          </h1>
+          <p class="cover-subtitle">新年的第一封信 · 婚礼邀请函</p>
+        </div>
+      </div>
+
+      <!-- 底部开启区 -->
+      <div class="cover-bottom cover-anim" style="--delay: 0.55s">
+        <div class="cover-meta-line">
+          <span>2027.01.01 午宴</span>
+          <span class="cover-meta-dot"></span>
+          <span>望江开元名庭大酒店</span>
+        </div>
+        <button class="cover-open-btn" id="openInvitationBtn" type="button">
+          <span class="cover-open-btn__text">开启请柬</span>
+          <span class="cover-open-btn__en">OPEN</span>
+          <svg class="cover-open-btn__arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 3V13M8 13L3.5 8.5M8 13L12.5 8.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 01 · 卷首语 · 邀请文案 ==================== -->
+    <section class="section section--paper" id="secLetter" data-chapter="01 / 07">
+      <div class="editorial-pad">
+        <div class="section-eyebrow reveal">
+          <span>CH. 01</span>
+          <span class="eyebrow-rule"></span>
+          <span>INVITATION LETTER</span>
+        </div>
+
+        <div class="monogram-wrap reveal" aria-hidden="true">
+          <svg class="monogram-svg" viewBox="0 0 88 88" fill="none">
+            <circle cx="44" cy="44" r="41" stroke="currentColor" stroke-width="0.6" opacity="0.45"/>
+            <circle cx="44" cy="44" r="36" stroke="currentColor" stroke-width="0.4" opacity="0.25"/>
+            <text x="32" y="51" font-family="Cormorant Garamond, Didot, Georgia, serif" font-size="22" font-style="italic" fill="currentColor" text-anchor="middle">W</text>
+            <line x1="44" y1="28" x2="44" y2="60" stroke="currentColor" stroke-width="0.5" opacity="0.5"/>
+            <text x="56" y="51" font-family="Cormorant Garamond, Didot, Georgia, serif" font-size="22" font-style="italic" fill="currentColor" text-anchor="middle">X</text>
+          </svg>
+        </div>
+
+        <h2 class="editorial-title reveal">
+          岁启新章，<br />与你共赴这一场相聚
+        </h2>
+
+        <div class="letter-body reveal">
+          <p>亲爱的家人与朋友：</p>
+          <p>
+            走过四季流转，穿过人海微风，我们终于在最好的时刻，决定把彼此的名字，写进往后每一年的日历里。
+          </p>
+          <p>
+            2027 年 1 月 1 日，新年伊始。我们谨以这封安静的信笺，诚挚邀请您莅临我们的婚礼午宴，见证常文才与刘馨怡的新程开启。
+          </p>
+          <p>
+            愿这一日的欢喜、酒杯轻碰的清响，与久别重逢的拥抱，都成为新一年最温柔的序言。
+          </p>
+        </div>
+
+        <div class="letter-signature reveal">
+          <span class="sig-en">With love, WenCai &amp; XinYi</span>
+          <span class="sig-zh">常文才 &nbsp;·&nbsp; 刘馨怡 &nbsp;敬邀</span>
+        </div>
+      </div>
+
+      <!-- 开篇不对称双图画页 -->
+      <div class="diptych-editorial reveal">
+        <figure class="photo-card diptych-editorial__main" data-photo-id="studio-01-bouquet">
+          <div class="photo-frame" style="aspect-ratio: 3 / 2">
+            <img
+              src="assets/photos/studio-01-bouquet.webp"
+              alt="常文才与刘馨怡白棚白花手捧婚纱照"
+              loading="lazy"
+              decoding="async"
+              style="object-position: 50% 24%"
+            />
+          </div>
+          <figcaption class="photo-caption">
+            <span>FIG. 01</span>
+            <span>白花与侧影</span>
+          </figcaption>
+        </figure>
+
+        <div class="diptych-editorial__row">
+          <p class="diptych-quote">
+            “人间万千风景，<br />最动人的是你恰好<br />站在光里。”
+          </p>
+          <figure class="photo-card diptych-editorial__side" data-photo-id="studio-06-bride">
+            <div class="photo-frame" style="aspect-ratio: 2 / 3">
+              <img
+                src="assets/photos/studio-06-bride.webp"
+                alt="刘馨怡白棚单人头纱特写"
+                loading="lazy"
+                decoding="async"
+                style="object-position: 42% 18%"
+              />
+            </div>
+            <figcaption class="photo-caption">
+              <span>FIG. 02</span>
+              <span>轻纱与晨光</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02 · 新人照片展示（画册 + 胶片滑阅） ==================== -->
+    <section class="section section--paper-alt" id="secGallery" data-chapter="02 / 07">
+      <div class="editorial-pad editorial-pad--tight-bottom">
+        <div class="section-eyebrow reveal">
+          <span>CH. 02</span>
+          <span class="eyebrow-rule"></span>
+          <span>THE LOOKBOOK · 18 PLATES</span>
+        </div>
+        <h2 class="section-heading reveal">影像画册</h2>
+        <p class="section-lead reveal">
+          四段光影，十八帧定格。轻触任意照片可进入全屏高清画廊。
+        </p>
+      </div>
+
+      <!-- 杂志主幅展示：白棚经典全身 -->
+      <figure class="photo-card full-bleed-plate reveal" data-photo-id="studio-02-classic">
+        <div class="photo-frame" style="aspect-ratio: 2 / 3">
+          <img
+            src="assets/photos/studio-02-classic.webp"
+            alt="常文才与刘馨怡白棚经典立姿全身照"
+            loading="lazy"
+            decoding="async"
+            style="object-position: 50% 22%"
+          />
+        </div>
+        <figcaption class="photo-caption photo-caption--padded">
+          <span>FIG. 03</span>
+          <span>黑与白的经典肖像 · STUDIO</span>
+        </figcaption>
+      </figure>
+
+      <!-- 错位横幅对页 -->
+      <div class="editorial-pair reveal">
+        <figure class="photo-card" data-photo-id="studio-03-eyes">
+          <div class="photo-frame" style="aspect-ratio: 3 / 2">
+            <img
+              src="assets/photos/studio-03-eyes.webp"
+              alt="常文才与刘馨怡白棚对视特写"
+              loading="lazy"
+              decoding="async"
+              style="object-position: 50% 25%"
+            />
+          </div>
+          <figcaption class="photo-caption">
+            <span>FIG. 04</span>
+            <span>目光交汇处</span>
+          </figcaption>
+        </figure>
+        <figure class="photo-card editorial-pair__offset" data-photo-id="studio-07-handkiss">
+          <div class="photo-frame" style="aspect-ratio: 3 / 2">
+            <img
+              src="assets/photos/studio-07-handkiss.webp"
+              alt="常文才轻吻刘馨怡手背"
+              loading="lazy"
+              decoding="async"
+              style="object-position: 38% 24%"
+            />
+          </div>
+          <figcaption class="photo-caption">
+            <span>FIG. 05</span>
+            <span>一吻定情</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- 全部 18 张可筛选横向胶片画廊 -->
+      <div class="filmstrip-block reveal">
+        <div class="filmstrip-header">
+          <div class="filter-tabs" id="galleryTabs" role="tablist" aria-label="按主题筛选照片">
+            <button class="filter-tab is-active" type="button" data-series="all" role="tab" aria-selected="true">全部 18</button>
+            <button class="filter-tab" type="button" data-series="studio" role="tab" aria-selected="false">白棚</button>
+            <button class="filter-tab" type="button" data-series="chinese" role="tab" aria-selected="false">新中式</button>
+            <button class="filter-tab" type="button" data-series="greenhouse" role="tab" aria-selected="false">花房</button>
+            <button class="filter-tab" type="button" data-series="forest" role="tab" aria-selected="false">森林</button>
+          </div>
+          <span class="filmstrip-hint">左右滑动 →</span>
+        </div>
+
+        <div class="filmstrip-track" id="filmstripTrack" aria-label="婚纱照胶片条带">
+          <!-- 由 app.js 动态渲染全部 18 张原比例照片 -->
+        </div>
+
+        <div class="filmstrip-footer">
+          <span class="filmstrip-counter" id="filmstripCounter">01 / 18</span>
+          <div class="filmstrip-progress" aria-hidden="true">
+            <span id="filmstripProgressBar"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03 · 爱情故事 ==================== -->
+    <section class="section section--paper" id="secStory" data-chapter="03 / 07">
+      <div class="editorial-pad">
+        <div class="section-eyebrow reveal">
+          <span>CH. 03</span>
+          <span class="eyebrow-rule"></span>
+          <span>OUR STORY</span>
+        </div>
+        <h2 class="section-heading reveal">我们的故事</h2>
+        <p class="section-lead reveal">
+          从初遇的心动，到并肩的日常，每一步都算数。
+        </p>
+
+        <div class="story-list" id="storyList">
+          <!-- 由 app.js 依据 config.js 动态渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04 · 墨金东方转场 · 时间地点与倒计时 ==================== -->
+    <section class="section section--obsidian" id="secDetails" data-chapter="04 / 07">
+      <!-- 东方新中式全幅主视觉，标题优雅落于上部暗调斑驳墙面 -->
+      <div class="obsidian-hero reveal">
+        <figure class="photo-card obsidian-hero__figure" data-photo-id="chinese-01-standing">
+          <img
+            src="assets/photos/chinese-01-standing.webp"
+            alt="常文才与刘馨怡东方新中式婚纱照"
+            loading="lazy"
+            decoding="async"
+            class="obsidian-hero__img"
+          />
+          <div class="obsidian-hero__shade-top" aria-hidden="true"></div>
+          <div class="obsidian-hero__shade-bottom" aria-hidden="true"></div>
+        </figure>
+        <div class="obsidian-hero__overlay-top">
+          <p class="obsidian-kicker">CH. 04 &nbsp;·&nbsp; SAVE THE DATE</p>
+          <h2 class="obsidian-title">良辰佳期</h2>
+        </div>
+      </div>
+
+      <div class="editorial-pad obsidian-content">
+        <!-- 实时倒计时 -->
+        <div class="countdown-card reveal" aria-live="polite">
+          <p class="countdown-label" id="countdownLabel">DISTANCE TO FOREVER · 距离婚礼</p>
+          <div class="countdown-grid" id="countdownGrid">
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cdDays">--</span>
+              <span class="countdown-unit">天 DAYS</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cdHours">--</span>
+              <span class="countdown-unit">时 HRS</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cdMinutes">--</span>
+              <span class="countdown-unit">分 MIN</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cdSeconds">--</span>
+              <span class="countdown-unit">秒 SEC</span>
+            </div>
+          </div>
+          <p class="countdown-done" id="countdownDone" hidden>
+            我们已携手步入崭新的人生旅程，感谢您的祝福。
+          </p>
+        </div>
+
+        <div class="gold-divider reveal" aria-hidden="true"></div>
+
+        <!-- 日期与地点精致杂志排版 -->
+        <div class="venue-sheet reveal">
+          <div class="venue-row">
+            <span class="venue-row__label">日期 · DATE</span>
+            <div class="venue-row__value">
+              <p class="venue-big-date">2027.01.01</p>
+              <p class="venue-sub">2027 年 1 月 1 日 · 星期五 · 丙午年冬月廿四</p>
+              <p class="venue-tag">午宴 · NOON BANQUET</p>
+            </div>
+          </div>
+
+          <div class="venue-hairline"></div>
+
+          <div class="venue-row">
+            <span class="venue-row__label">地点 · VENUE</span>
+            <div class="venue-row__value">
+              <p class="venue-name">望江开元名庭大酒店</p>
+              <p class="venue-sub">安徽省安庆市望江县望江大道88号</p>
+              <p class="venue-note">详见当日酒店大堂婚礼水牌指引</p>
+            </div>
+          </div>
+
+          <div class="venue-actions">
+            <button class="btn-obsidian btn-obsidian--primary" id="openMapSheetBtn" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/>
+                <circle cx="12" cy="10" r="2.5"/>
+              </svg>
+              <span>地图导航</span>
+            </button>
+            <button class="btn-obsidian" id="copyAddressBtn" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="1.5"/>
+                <path d="M5 15H4a1.5 1.5 0 0 1-1.5-1.5V4A1.5 1.5 0 0 1 4 2.5h9.5A1.5 1.5 0 0 1 15 4v1"/>
+              </svg>
+              <span>复制地址</span>
+            </button>
+            <button class="btn-obsidian btn-obsidian--wide" id="addCalendarBtn" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="16" rx="1.5"/>
+                <path d="M16 3v4M8 3v4M3 10h18"/>
+              </svg>
+              <span>添加到手机日历（.ics 提醒）</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 05 · 婚礼流程 ==================== -->
+      <div class="schedule-wrap" id="secSchedule" data-chapter="05 / 07">
+        <div class="editorial-pad">
+          <div class="section-eyebrow section-eyebrow--light reveal">
+            <span>CH. 05</span>
+            <span class="eyebrow-rule"></span>
+            <span>THE SCHEDULE</span>
+          </div>
+          <h2 class="section-heading section-heading--light reveal">婚礼流程</h2>
+
+          <figure class="photo-card obsidian-plate reveal" data-photo-id="chinese-02-seated">
+            <div class="photo-frame" style="aspect-ratio: 1175 / 1800">
+              <img
+                src="assets/photos/chinese-02-seated.webp"
+                alt="常文才与刘馨怡东方新中式坐姿合影"
+                loading="lazy"
+                decoding="async"
+                style="object-position: 50% 42%"
+              />
+            </div>
+            <figcaption class="photo-caption photo-caption--light">
+              <span>FIG. 06</span>
+              <span>青花红果 · 静候佳客</span>
+            </figcaption>
+          </figure>
+
+          <div class="timeline" id="timeline">
+            <div class="timeline__track" aria-hidden="true">
+              <span class="timeline__fill" id="timelineFill"></span>
+            </div>
+            <ol class="timeline__list" id="scheduleList">
+              <!-- 由 app.js 动态渲染 -->
+            </ol>
+          </div>
+
+          <p class="schedule-footnote reveal">
+            * 具体流程与时间节点以婚礼当日现场安排为准。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 06 · 日光森林画卷（舒展呼吸过渡） ==================== -->
+    <section class="section section--paper" id="secForest" data-chapter="06 / 07">
+      <div class="editorial-pad editorial-pad--tight-bottom">
+        <div class="section-eyebrow reveal">
+          <span>INTERLUDE</span>
+          <span class="eyebrow-rule"></span>
+          <span>IN THE SUNLIGHT</span>
+        </div>
+        <h2 class="section-heading reveal">日光之下</h2>
+        <p class="section-lead reveal">
+          草坪、微风、秋叶与笑声——这是关于自由与相爱的另一面。
+        </p>
+      </div>
+
+      <!-- 情绪高潮横幅：举花抱起 -->
+      <figure class="photo-card full-bleed-plate reveal" data-photo-id="forest-03-lift">
+        <div class="photo-frame" style="aspect-ratio: 3 / 2">
+          <img
+            src="assets/photos/forest-03-lift.webp"
+            alt="常文才在草坪抱起刘馨怡，刘馨怡高举手捧花"
+            loading="lazy"
+            decoding="async"
+            style="object-position: 36% 28%"
+          />
+        </div>
+        <figcaption class="photo-caption photo-caption--padded">
+          <span>FIG. 07</span>
+          <span>把花束举向晴天</span>
+        </figcaption>
+      </figure>
+
+      <!-- 双拼林间温柔 -->
+      <div class="forest-grid reveal">
+        <figure class="photo-card" data-photo-id="forest-02-gaze">
+          <div class="photo-frame" style="aspect-ratio: 3 / 2">
+            <img
+              src="assets/photos/forest-02-gaze.webp"
+              alt="林间对视半身照"
+              loading="lazy"
+              decoding="async"
+              style="object-position: 35% 24%"
+            />
+          </div>
+          <figcaption class="photo-caption">
+            <span>FIG. 08</span>
+            <span>林间对视</span>
+          </figcaption>
+        </figure>
+        <figure class="photo-card" data-photo-id="forest-04-kiss">
+          <div class="photo-frame" style="aspect-ratio: 3 / 2">
+            <img
+              src="assets/photos/forest-04-kiss.webp"
+              alt="森林草坪拥吻照"
+              loading="lazy"
+              decoding="async"
+              style="object-position: 42% 28%"
+            />
+          </div>
+          <figcaption class="photo-caption">
+            <span>FIG. 09</span>
+            <span>微风与拥吻</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- 双竖图杂志拼贴 -->
+      <div class="forest-diptych reveal">
+        <figure class="photo-card forest-diptych__left" data-photo-id="forest-01-lawn-portrait">
+          <div class="photo-frame" style="aspect-ratio: 2 / 3">
+            <img
+              src="assets/photos/forest-01-lawn-portrait.webp"
+              alt="阳光树林草坪全身合影"
+              loading="lazy"
+              decoding="async"
+              style="object-position: 48% 58%"
+            />
+          </div>
+          <figcaption class="photo-caption">
+            <span>FIG. 10</span>
+            <span>高树晴空</span>
+          </figcaption>
+        </figure>
+        <figure class="photo-card forest-diptych__right" data-photo-id="forest-06-closeup">
+          <div class="photo-frame" style="aspect-ratio: 2 / 3">
+            <img
+              src="assets/photos/forest-06-closeup.webp"
+              alt="逆光贴鼻闭眼特写"
+              loading="lazy"
+              decoding="async"
+              style="object-position: 50% 35%"
+            />
+          </div>
+          <figcaption class="photo-caption">
+            <span>FIG. 11</span>
+            <span>逆光里的呼吸</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ==================== 07 · 宾客回执与寄语 ==================== -->
+    <section class="section section--paper-alt" id="secRsvp" data-chapter="07 / 07">
+      <div class="editorial-pad">
+        <div class="section-eyebrow reveal">
+          <span>CH. 07</span>
+          <span class="eyebrow-rule"></span>
+          <span>RSVP &amp; WISHES</span>
+        </div>
+        <h2 class="section-heading reveal">宾客回执</h2>
+        <p class="section-lead reveal">
+          为方便我们悉心安排席位与餐叙，诚请您填写出席回执，亦可留下美好寄语。
+        </p>
+
+        <div class="rsvp-card reveal">
+          <form class="rsvp-form" id="rsvpForm" novalidate>
+            <div class="form-field">
+              <label for="guestName">您的姓名 <span class="req">*</span></label>
+              <input
+                type="text"
+                id="guestName"
+                name="name"
+                placeholder="请输入您的姓名或称呼"
+                autocomplete="name"
+                required
+                maxlength="24"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="guestPhone">联系电话</label>
+              <input
+                type="tel"
+                id="guestPhone"
+                name="phone"
+                placeholder="选填，便于当日联系指引"
+                autocomplete="tel"
+                maxlength="20"
+              />
+            </div>
+
+            <div class="form-field">
+              <span class="field-label">是否出席 <span class="req">*</span></span>
+              <div class="segmented" role="radiogroup" aria-label="是否出席">
+                <label class="segmented__item is-selected">
+                  <input type="radio" name="attendance" value="attend" checked />
+                  <span>欣然赴约</span>
+                </label>
+                <label class="segmented__item">
+                  <input type="radio" name="attendance" value="decline" />
+                  <span>遗憾缺席</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-field" id="guestCountField">
+              <span class="field-label">同行人数（含本人）</span>
+              <div class="stepper">
+                <button class="stepper__btn" type="button" id="countDec" aria-label="减少人数">−</button>
+                <span class="stepper__value" id="countDisplay">1 位</span>
+                <button class="stepper__btn" type="button" id="countInc" aria-label="增加人数">+</button>
+                <input type="hidden" id="guestCount" name="count" value="1" />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="guestMessage">寄语祝福 / 饮食备注</label>
+              <textarea
+                id="guestMessage"
+                name="message"
+                rows="3"
+                placeholder="写下您的祝福，或告知忌口、儿童座椅等需求…"
+                maxlength="240"
+              ></textarea>
+            </div>
+
+            <p class="form-error" id="rsvpError" role="alert" hidden></p>
+
+            <button class="btn-submit" type="submit" id="rsvpSubmitBtn">
+              <span>提交回执</span>
+              <span class="btn-submit__en">SEND RSVP</span>
+            </button>
+          </form>
+
+          <!-- 提交成功回执卡 -->
+          <div class="rsvp-success" id="rsvpSuccess" hidden>
+            <div class="seal-badge" aria-hidden="true">
+              <span>已收到</span>
+            </div>
+            <h3 class="rsvp-success__title" id="rsvpSuccessTitle">谢谢您的回复</h3>
+            <p class="rsvp-success__desc" id="rsvpSuccessDesc"></p>
+            <button class="rsvp-reset-btn" type="button" id="rsvpEditBtn">修改回执或再写一条</button>
+          </div>
+        </div>
+
+        <!-- 寄语墙 -->
+        <div class="wishes-section reveal">
+          <div class="wishes-header">
+            <span class="wishes-title">留言与致意</span>
+            <span class="wishes-count" id="wishesCount">02 条</span>
+          </div>
+          <div class="wishes-list" id="wishesList">
+            <!-- 由 app.js 渲染 -->
+          </div>
+          <p class="wishes-note" id="rsvpStorageNote">
+            * 回执与祝福已为您保存在本页，期待您的到来。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 08 · 结尾感谢语 & 刊尾 ==================== -->
+    <footer class="section section--finale" id="secFinale">
+      <figure class="photo-card finale-plate reveal" data-photo-id="studio-08-rings">
+        <div class="photo-frame" style="aspect-ratio: 3 / 2">
+          <img
+            src="assets/photos/studio-08-rings.webp"
+            alt="常文才与刘馨怡展示婚戒贴额特写"
+            loading="lazy"
+            decoding="async"
+            style="object-position: 50% 28%"
+          />
+        </div>
+      </figure>
+
+      <div class="editorial-pad finale-content reveal">
+        <p class="finale-en">Thank You For Being Part Of Our Story</p>
+        <h2 class="finale-title">
+          满心欢喜，感恩相遇
+        </h2>
+        <p class="finale-text">
+          谢谢您穿过岁月与路途，<br />
+          奔赴这场属于我们的约会。<br />
+          山水有相逢，来日皆可期。<br />
+          2027 年 1 月 1 日，我们在望江等您。
+        </p>
+
+        <div class="finale-actions">
+          <button class="btn-finale btn-finale--solid" id="shareInviteBtn" type="button">
+            <span>分享这份请柬</span>
+          </button>
+          <button class="btn-finale" id="backToTopBtn" type="button">
+            <span>回到封面</span>
+          </button>
+        </div>
+
+        <div class="colophon">
+          <span class="colophon__rule"></span>
+          <p class="colophon__names">常文才 &amp; 刘馨怡</p>
+          <p class="colophon__meta">2027.01.01 &nbsp;·&nbsp; WANGJIANG KAIYUAN</p>
+          <p class="colophon__issue">THE WEDDING ISSUE &nbsp;·&nbsp; NO. 01</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================== 地图导航选择弹层 ==================== -->
+  <div class="sheet-backdrop" id="mapSheet" hidden aria-hidden="true">
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="mapSheetTitle">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <h3 class="sheet-title" id="mapSheetTitle">选择导航应用</h3>
+      <p class="sheet-subtitle">安徽省安庆市望江县望江大道88号<br />望江开元名庭大酒店</p>
+      <div class="sheet-links">
+        <a class="sheet-link" id="amapLink" href="#" target="_blank" rel="noopener noreferrer">
+          <span>高德地图</span>
+          <span class="sheet-link__en">AMAP</span>
+        </a>
+        <a class="sheet-link" id="baiduLink" href="#" target="_blank" rel="noopener noreferrer">
+          <span>百度地图</span>
+          <span class="sheet-link__en">BAIDU</span>
+        </a>
+        <a class="sheet-link" id="appleLink" href="#" target="_blank" rel="noopener noreferrer">
+          <span>Apple 地图</span>
+          <span class="sheet-link__en">APPLE MAPS</span>
+        </a>
+      </div>
+      <button class="sheet-cancel" id="mapSheetClose" type="button">取消</button>
+    </div>
+  </div>
+
+  <!-- ==================== 高清全屏灯箱画廊 ==================== -->
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="高清照片浏览">
+    <div class="lightbox__top">
+      <span class="lightbox__counter" id="lightboxCounter">01 / 18</span>
+      <button class="lightbox__close" id="lightboxClose" type="button" aria-label="关闭大图">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <div class="lightbox__stage" id="lightboxStage">
+      <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" type="button" aria-label="上一张">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </button>
+      <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+      <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" type="button" aria-label="下一张">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M9 18l6-6-6-6"/>
+        </svg>
+      </button>
+    </div>
+    <div class="lightbox__bottom">
+      <p class="lightbox__series" id="lightboxSeries"></p>
+      <p class="lightbox__caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- 轻提示 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
